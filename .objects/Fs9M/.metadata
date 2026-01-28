@@ -1,0 +1,11 @@
+﻿{
+  "Name": "Calcolatrice app",
+  "Type": "App",
+  "Id": "Fs9MuaYGLEaIkxxNo_2oLg",
+  "Reference": "7SZpV5pNGEe7Zhg-JSr4WQ/Fs9MuaYGLEaIkxxNo_2oLg",
+  "Created": "2025-11-26T16:09:43.9522987Z",
+  "Updated": "2025-11-26T16:09:43.9522987Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

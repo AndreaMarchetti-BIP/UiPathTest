@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="dJK6WJ2aIEaN-jG_mUnUgA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="c9914843-1620-4b6f-95ae-aa9795c673b6" CvElementArea="209, 396, 96, 65" CvTextArea="249, 420, 15, 20" CvTextArgument="9" CvType="Button" DesignTimeRectangle="210, 398, 96, 63" DesignTimeScaleFactor="1.25" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;uia cls='LandmarkTarget' /&gt;&lt;uia automationid='NumberPad' cls='NamedContainerAutomationPeer' name='Tastierino numerico' /&gt;&lt;uia automationid='num9Button' cls='Button' name='Nove' /&gt;" Guid="6ac42e36-004d-469c-8a1c-7c68efc0e601" ScopeSelectorArgument="&lt;wnd app='applicationframehost.exe' appid='Microsoft.WindowsCalculator_8wekyb3d8bbwe!App' title='Calcolatrice' /&gt;" SearchSteps="Selector, CV" Version="V6">
+      <imageRef attrName="InformativeScreenshot" originalValue="8ce989a42a3b4affc36227ce401e1c20.png" xmlns="">05eK6BvTsyEGb_Hcp77wmxQ</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="bQkyaPo5aUudAb1fUz7mAA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="c9914843-1620-4b6f-95ae-aa9795c673b6" CvElementArea="112, 329, 95, 66" CvTextArea="148, 351, 22, 21" CvTextArgument="x2" CvType="Button" DesignTimeRectangle="111, 332, 96, 63" DesignTimeScaleFactor="1.25" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;uia cls='LandmarkTarget' /&gt;&lt;uia automationid='StandardFunctions' cls='NamedContainerAutomationPeer' name='Funzioni standard' /&gt;&lt;uia automationid='xpower2Button' cls='Button' name='Quadrato' /&gt;" Guid="e89b9948-4813-4097-8092-075913f5749c" ScopeSelectorArgument="&lt;wnd app='applicationframehost.exe' appid='Microsoft.WindowsCalculator_8wekyb3d8bbwe!App' title='Calcolatrice' /&gt;" SearchSteps="Selector, CV" Version="V6">
+      <imageRef attrName="InformativeScreenshot" originalValue="32248fb1614d1f0e343ab489f3090e4a.png" xmlns="">0PXtTDKglqk-kTlsBCaKNpQ</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="_cWrZ6sCPUCrja_gYcNg4g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="c9914843-1620-4b6f-95ae-aa9795c673b6" CvElementArea="209, 329, 96, 66" CvTextArea="244, 351, 25, 21" CvTextArgument="2x" CvType="Button" DesignTimeRectangle="210, 332, 96, 63" DesignTimeScaleFactor="1.25" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;uia cls='LandmarkTarget' /&gt;&lt;uia automationid='StandardFunctions' cls='NamedContainerAutomationPeer' name='Funzioni standard' /&gt;&lt;uia automationid='squareRootButton' cls='Button' name='Radice quadrata' /&gt;" Guid="1ef2f80f-2f42-4c66-ae36-a504e2d5a12a" ScopeSelectorArgument="&lt;wnd app='applicationframehost.exe' appid='Microsoft.WindowsCalculator_8wekyb3d8bbwe!App' title='Calcolatrice' /&gt;" SearchSteps="Selector, CV" Version="V6">
+      <imageRef attrName="InformativeScreenshot" originalValue="f8d63eb22b18f4195cbdff4563a95069.png" xmlns="">0BT0EDO-JSEGDy_bHG_hT_w</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

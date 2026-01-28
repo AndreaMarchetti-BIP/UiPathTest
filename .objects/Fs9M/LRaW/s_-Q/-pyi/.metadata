@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Button (13)",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "-pyiqduAXkenO0QLoF5IHQ",
+  "Reference": "7SZpV5pNGEe7Zhg-JSr4WQ/-pyiqduAXkenO0QLoF5IHQ",
+  "ParentRef": "7SZpV5pNGEe7Zhg-JSr4WQ/s_-Qaoz7q0Om8OuwHTaz1w",
+  "Created": "2025-11-26T16:09:45.1855075Z",
+  "Updated": "2025-11-26T16:09:45.1855075Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

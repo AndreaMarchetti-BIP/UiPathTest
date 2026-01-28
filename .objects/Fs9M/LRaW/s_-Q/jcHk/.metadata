@@ -1,0 +1,13 @@
+﻿{
+  "Name": "CE",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "jcHk06duR0KTcQbgSZD8vA",
+  "Reference": "7SZpV5pNGEe7Zhg-JSr4WQ/jcHk06duR0KTcQbgSZD8vA",
+  "ParentRef": "7SZpV5pNGEe7Zhg-JSr4WQ/s_-Qaoz7q0Om8OuwHTaz1w",
+  "Created": "2025-11-26T16:09:44.1941258Z",
+  "Updated": "2025-11-26T16:09:44.1941258Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
