@@ -122,6 +122,8 @@
       <AssemblyReference>UiPath.MicrosoftOffice365</AssemblyReference>
       <AssemblyReference>UiPath.MicrosoftOffice365.Activities</AssemblyReference>
       <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
   <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="979.6,1096.8" sap2010:WorkflowViewState.IdRef="Sequence_1">
@@ -233,7 +235,7 @@
             </p:CvExtractDataTableWithDescriptor>
             <ui:OutputDataTable DataTable="[tb]" DisplayName="Output Data Table as Text" sap:VirtualizedContainerService.HintSize="400,112.8" sap2010:WorkflowViewState.IdRef="OutputDataTable_1" Text="[text]" />
             <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="400,174.4" sap2010:WorkflowViewState.IdRef="LogMessage_2" Message="[text]" />
-            <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="400,165.6" sap2010:WorkflowViewState.IdRef="LogMessage_3" Message="[text]" />
+            <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="400,165.6" sap2010:WorkflowViewState.IdRef="LogMessage_3" Message="[text + &quot;.&quot;]" />
           </Sequence>
         </ActivityAction>
       </p:CVScope.Body>
